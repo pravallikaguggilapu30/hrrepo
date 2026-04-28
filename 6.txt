@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hufuhfhuhuhuhus
+=======
+print"sname"
+>>>>>>> de0ac88bc5ce056bee29c8753818e7f780b7e6a9
